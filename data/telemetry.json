@@ -1,0 +1,115 @@
+{
+  "username": "Venkatasai6789",
+  "updated_at": "2026-12-03",
+  "created_year": 2022,
+  "total_repos": 75,
+  "public_repos": 59,
+  "private_repos": 16,
+  "total_contributions": 852,
+  "total_commits": 776,
+  "total_code_mb": 26.7,
+  "recent_public": [
+    {
+      "name": "Upstride",
+      "full_name": "Venkatasai6789/Upstride",
+      "url": "https://github.com/Venkatasai6789/Upstride",
+      "homepage": "",
+      "private": false,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-03"
+    },
+    {
+      "name": "Pulse",
+      "full_name": "Venkatasai6789/Pulse",
+      "url": "https://github.com/Venkatasai6789/Pulse",
+      "homepage": "",
+      "private": false,
+      "language": "Dart",
+      "pushed_at": "2026-11-26"
+    },
+    {
+      "name": "FlowSense-AI",
+      "full_name": "Venkatasai6789/FlowSense-AI",
+      "url": "https://github.com/Venkatasai6789/FlowSense-AI",
+      "homepage": "",
+      "private": false,
+      "language": "Python",
+      "pushed_at": "2026-11-25"
+    },
+    {
+      "name": "Apraxia",
+      "full_name": "Venkatasai6789/Apraxia",
+      "url": "https://github.com/Venkatasai6789/Apraxia",
+      "homepage": "",
+      "private": false,
+      "language": "Python",
+      "pushed_at": "2026-11-18"
+    }
+  ],
+  "recent_private": [
+    {
+      "name": "Disfrutar-2K26",
+      "full_name": "Venkatasai6789/Disfrutar-2K26",
+      "url": "https://github.com/Venkatasai6789/Disfrutar-2K26",
+      "homepage": "",
+      "private": true,
+      "language": "TypeScript",
+      "pushed_at": "2026-08-04"
+    },
+    {
+      "name": "Portfolio_Website",
+      "full_name": "Venkatasai6789/Portfolio_Website",
+      "url": "https://github.com/Venkatasai6789/Portfolio_Website",
+      "homepage": "",
+      "private": true,
+      "language": "TypeScript",
+      "pushed_at": "2026-07-05"
+    },
+    {
+      "name": "ACM_KARE",
+      "full_name": "Venkatasai6789/ACM_KARE",
+      "url": "https://github.com/Venkatasai6789/ACM_KARE",
+      "homepage": "",
+      "private": true,
+      "language": "TypeScript",
+      "pushed_at": "2026-05-16"
+    }
+  ],
+  "top_languages": [
+    {
+      "name": "TypeScript",
+      "bytes": 11732605,
+      "pct": 41.8
+    },
+    {
+      "name": "Python",
+      "bytes": 4129567,
+      "pct": 14.7
+    },
+    {
+      "name": "Kotlin",
+      "bytes": 3153401,
+      "pct": 11.2
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 3096056,
+      "pct": 11.0
+    },
+    {
+      "name": "Dart",
+      "bytes": 1808358,
+      "pct": 6.4
+    },
+    {
+      "name": "CSS",
+      "bytes": 1166643,
+      "pct": 4.2
+    },
+    {
+      "name": "Jupyter Notebook",
+      "bytes": 1097221,
+      "pct": 3.9
+    }
+  ]
+}
