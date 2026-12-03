@@ -1,0 +1,54 @@
+name: Update Profile Telemetry & Cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/generate_cards.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate public + private telemetry SVG cards
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_GH_TOKEN || github.token }}
+          GH_USERNAME: ${{ github.repository_owner }}
+        run: python .github/scripts/generate_cards.py
+
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.PROFILE_GH_TOKEN || github.token }}
+          outputs: |
+            assets/github-snake-dark.svg?palette=github-dark&color_snake=#AEA8FE&color_dots=#161b22,#1e293b,#2563eb,#6366f1,#AEA8FE
+            assets/github-snake.svg?palette=github-light&color_snake=#5B4CE6&color_dots=#ebedf0,#c7d2fe,#818cf8,#4f46e5,#3730a3
+
+      - name: Commit and push updated SVG assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          if git diff --staged --quiet; then
+            echo "No asset changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(profile): refresh telemetry and contribution assets"
+          git push
