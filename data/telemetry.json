@@ -7,7 +7,6 @@
   "private_repos": 16,
   "total_contributions": 854,
   "total_commits": 778,
-  "total_code_mb": 26.7,
   "recent_public": [
     {
       "name": "Upstride",
@@ -79,37 +78,51 @@
     {
       "name": "TypeScript",
       "bytes": 11732605,
-      "pct": 41.8
+      "pct": 41.8,
+      "color": "#3178c6"
     },
     {
       "name": "Python",
       "bytes": 4129567,
-      "pct": 14.7
+      "pct": 14.7,
+      "color": "#3572A5"
     },
     {
       "name": "Kotlin",
       "bytes": 3153401,
-      "pct": 11.2
+      "pct": 11.2,
+      "color": "#A97BFF"
     },
     {
       "name": "JavaScript",
       "bytes": 3096056,
-      "pct": 11.0
+      "pct": 11.0,
+      "color": "#f1e05a"
     },
     {
       "name": "Dart",
       "bytes": 1808358,
-      "pct": 6.4
+      "pct": 6.4,
+      "color": "#00B4AB"
     },
     {
       "name": "CSS",
       "bytes": 1166643,
-      "pct": 4.2
+      "pct": 4.2,
+      "color": "#663399"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 1097221,
-      "pct": 3.9
+      "pct": 3.9,
+      "color": "#DA5B0B"
+    },
+    {
+      "name": "HTML",
+      "bytes": 837665,
+      "pct": 3.0,
+      "color": "#e34c26"
     }
-  ]
+  ],
+  "total_code_bytes": 28041255
 }
