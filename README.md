@@ -49,32 +49,32 @@
 
 ### Selected Engineering & Design Work
 
-| Project | Highlights & Impact | Core Stack | Links |
+| Project | Highlights & Impact | Core Stack | Access |
 | :--- | :--- | :--- | :--- |
-| **MARGAURA** | **1st Place Winner** (Future 6.0 · Yi \| CII YUVA) — Civic road safety platform with real-time hazard intelligence & semantic haptic guidance | `Flutter` `Dart` `Node.js` `PostgreSQL` | [Repo](https://github.com/Venkatasai6789/Margaura) |
-| **KICKS** | **1st Place Winner** (UI-DOPPELGANGER 2026) — Interactive footwear eCommerce experience with physics-driven motion & editorial typography | `React 19` `TypeScript` `Tailwind v4` `Motion` | [Repo](https://github.com/Venkatasai6789/Kicks) · [Live](https://kicks-drab-two.vercel.app) |
-| **Sentinel Forensics** | 16-module native Android mobile forensics, on-device deepfake video/voice detection & endpoint security suite | `Kotlin` `Jetpack Compose` `TFLite` `Room` | [Repo](https://github.com/Venkatasai6789/Sentinel-Forensics) |
-| **Klyro** | Tamper-resistant Windows kiosk browser for high-stakes coding exams (`v1.2.0` release · `285` passing automated tests) | `C#` `.NET 8` `WinUI 3` `PowerShell` | [Repo](https://github.com/Venkatasai6789/Klyro) |
-| **P.U.L.S.E.** | Pollinator sustainability ecosystem combining cross-platform mobile telemetry, Gemini AI & ESP32 sensor hardware (`144` tests) | `Flutter` `Firebase` `Gemini AI` `ESP32` | [Repo](https://github.com/Venkatasai6789/Pulse) |
-| **FlowSense-AI** | Adaptive urban traffic signal optimization & emergency vehicle green-corridor preemption using real-time computer vision | `FastAPI` `OpenCV` `YOLO` `React 19` | [Repo](https://github.com/Venkatasai6789/FlowSense-AI) |
-| **AI Incident Response** | Autonomous SRE alert triage with `pgvector` SOP retrieval, Gemini 2.5 Flash root-cause analysis & Telegram HITL gates (`33/33` tests) | `FastAPI` `pgvector` `Gemini` `React 19` | [Repo](https://github.com/Venkatasai6789/Ai_Driven_Incident_Response) · [Live](https://ai-driven-incident-response.vercel.app) |
-| **CARE Community Radio** | Solo-built campus FM (`88.4 MHz`) streaming platform with live player, episode archive & multi-factor station admin dashboard | `JavaScript` `Python` `Supabase` `Render` | [Repo](https://github.com/Venkatasai6789/Kalasalingam_Radio_Station) · [Live](https://radio.kalasalingam.ac.in/) |
+| **[MARGAURA](https://github.com/Venkatasai6789/Margaura)** | **1st Place Winner** (Future 6.0 · Yi \| CII YUVA) — Civic road safety platform with real-time hazard intelligence & semantic haptic guidance | `Flutter` `Dart` `Node.js` `PostgreSQL` | [GitHub](https://github.com/Venkatasai6789/Margaura) |
+| **[KICKS](https://github.com/Venkatasai6789/Kicks)** | **1st Place Winner** (UI-DOPPELGANGER 2026) — Interactive footwear eCommerce experience with physics-driven motion & editorial typography | `React 19` `TypeScript` `Tailwind v4` `Motion` | [Live](https://kicks-drab-two.vercel.app) |
+| **[Sentinel Forensics](https://github.com/Venkatasai6789/Sentinel-Forensics)** | 16-module native Android mobile forensics, on-device deepfake video/voice detection & endpoint security suite | `Kotlin` `Jetpack Compose` `TFLite` `Room` | [GitHub](https://github.com/Venkatasai6789/Sentinel-Forensics) |
+| **[Klyro](https://github.com/Venkatasai6789/Klyro)** | Tamper-resistant Windows kiosk browser for high-stakes coding exams (`v1.2.0` release · `285` passing automated tests) | `C#` `.NET 8` `WinUI 3` `PowerShell` | [GitHub](https://github.com/Venkatasai6789/Klyro) |
+| **[P.U.L.S.E.](https://github.com/Venkatasai6789/Pulse)** | Pollinator sustainability ecosystem combining cross-platform mobile telemetry, Gemini AI & ESP32 sensor hardware (`144` tests) | `Flutter` `Firebase` `Gemini AI` `ESP32` | [GitHub](https://github.com/Venkatasai6789/Pulse) |
+| **[FlowSense-AI](https://github.com/Venkatasai6789/FlowSense-AI)** | Adaptive urban traffic signal optimization & emergency vehicle green-corridor preemption using real-time computer vision | `FastAPI` `OpenCV` `YOLO` `React 19` | [GitHub](https://github.com/Venkatasai6789/FlowSense-AI) |
+| **[AI Incident Response](https://github.com/Venkatasai6789/Ai_Driven_Incident_Response)** | Autonomous SRE alert triage with `pgvector` SOP retrieval, Gemini 2.5 Flash root-cause analysis & Telegram HITL gates (`33/33` tests) | `FastAPI` `pgvector` `Gemini` `React 19` | [Live](https://ai-driven-incident-response.vercel.app) |
+| **[CARE Community Radio](https://github.com/Venkatasai6789/Kalasalingam_Radio_Station)** | Solo-built campus FM (`88.4 MHz`) streaming platform with live player, episode archive & multi-factor station admin dashboard | `JavaScript` `Python` `Supabase` `Render` | [Live](https://radio.kalasalingam.ac.in/) |
 
 <details>
 <summary><strong>More Engineering, Campus & Research Systems</strong></summary>
 
 <br />
 
-| Project | Summary | Core Stack | Links |
+| Project | Summary | Core Stack | Access |
 | :--- | :--- | :--- | :--- |
-| **DISFRUTAR 2K26** | National 32-hour AI Hackathon portal with telemetry boot HUD & real-time registration for **CARE ACM Student Chapter** | `React 19` `TypeScript` `Firebase` `GSAP` | [Repo](https://github.com/Venkatasai6789/DSFRUTAR-2K26) · [Live](https://dsfrutar-2-k26.vercel.app) |
-| **CARE ACM Portal** | Official student chapter web presence featuring 3D event cards, team hierarchy & dark-mode glassmorphic UI | `Next.js` `React` `TypeScript` `GSAP` | [Repo](https://github.com/Venkatasai6789/ACM-WEBSITE-KARE) · [Live](https://kare.acm.org/) |
-| **ScoreCraft Club** | Club website & academic glassmorphism UI/UX design system crafted as UI/UX Designer | `React` `TypeScript` `Tailwind` `Framer Motion` | [Live](https://score-craft.vercel.app/) |
-| **ReGiVe** | Zero-waste food rescue loop powered by OpenAI CLIP, Salesforce BLIP, FAISS vector matching & Argon2id RBAC | `PyTorch` `FastAPI` `FAISS` `React 19` | [Repo](https://github.com/Venkatasai6789/ReGive) |
-| **Apraxia** | Clinical Childhood Apraxia of Speech screening & acoustic analysis platform with ESP32 INMP441 I2S audio acquisition | `PyTorch` `openSMILE` `FastAPI` `ESP32` | [Repo](https://github.com/Venkatasai6789/Apraxia) |
-| **MEDjestic** | Three-tier biomedical waste classification & WHO/CDC compliance tracker using YOLO11 & ByteTrack | `YOLO11` `ByteTrack` `React` `Node.js` | [Repo](https://github.com/Venkatasai6789/MEDjestic) |
-| **DF-LAB-EXPERIMENTS** | Digital forensics lab experiments covering Ghidra, Autopsy, Sleuth Kit, Wireshark & FTK Imager (`6 ★`) | `Digital Forensics` `Reverse Engineering` | [Repo](https://github.com/Venkatasai6789/DF-LAB-EXPERIMENTS) |
-| **ScholarSync** | Offline-first student academic PWA with client-side AES-256 encryption & stale-while-revalidate sync | `TypeScript` `Python` `PWA` | [Live](https://scholar-sync-ten.vercel.app) |
+| **[DISFRUTAR 2K26](https://github.com/Venkatasai6789/DSFRUTAR-2K26)** | National 32-hour AI Hackathon portal with telemetry boot HUD & real-time registration for **CARE ACM Student Chapter** | `React 19` `TypeScript` `Firebase` `GSAP` | [Live](https://dsfrutar-2-k26.vercel.app) |
+| **[CARE ACM Portal](https://github.com/Venkatasai6789/ACM-WEBSITE-KARE)** | Official student chapter web presence featuring 3D event cards, team hierarchy & dark-mode glassmorphic UI | `Next.js` `React` `TypeScript` `GSAP` | [Live](https://kare.acm.org/) |
+| **[ScoreCraft Club](https://score-craft.vercel.app/)** | Club website & academic glassmorphism UI/UX design system crafted as UI/UX Designer | `React` `TypeScript` `Tailwind` `Framer Motion` | [Live](https://score-craft.vercel.app/) |
+| **[ReGiVe](https://github.com/Venkatasai6789/ReGive)** | Zero-waste food rescue loop powered by OpenAI CLIP, Salesforce BLIP, FAISS vector matching & Argon2id RBAC | `PyTorch` `FastAPI` `FAISS` `React 19` | [GitHub](https://github.com/Venkatasai6789/ReGive) |
+| **[Apraxia](https://github.com/Venkatasai6789/Apraxia)** | Clinical Childhood Apraxia of Speech screening & acoustic analysis platform with ESP32 INMP441 I2S audio acquisition | `PyTorch` `openSMILE` `FastAPI` `ESP32` | [GitHub](https://github.com/Venkatasai6789/Apraxia) |
+| **[MEDjestic](https://github.com/Venkatasai6789/MEDjestic)** | Three-tier biomedical waste classification & WHO/CDC compliance tracker using YOLO11 & ByteTrack | `YOLO11` `ByteTrack` `React` `Node.js` | [GitHub](https://github.com/Venkatasai6789/MEDjestic) |
+| **[DF-LAB-EXPERIMENTS](https://github.com/Venkatasai6789/DF-LAB-EXPERIMENTS)** | Digital forensics lab experiments covering Ghidra, Autopsy, Sleuth Kit, Wireshark & FTK Imager (`6 ★`) | `Digital Forensics` `Reverse Engineering` | [GitHub](https://github.com/Venkatasai6789/DF-LAB-EXPERIMENTS) |
+| **[ScholarSync](https://scholar-sync-ten.vercel.app)** | Offline-first student academic PWA with client-side AES-256 encryption & stale-while-revalidate sync | `TypeScript` `Python` `PWA` | [Live](https://scholar-sync-ten.vercel.app) |
 
 </details>
 
