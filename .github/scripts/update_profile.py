@@ -190,18 +190,13 @@ def fetch_telemetry(token: str) -> dict:
     }
 
 
-def format_repo_line(item: dict) -> str:
-    lang = item["language"]
-    date_str = item["pushed_at"]
+def format_recent_inline(item: dict) -> str:
     if item["private"]:
         hp = item["homepage"]
         if hp and hp.startswith("http"):
-            label = f"[{item['name']}]({hp}) *(private)*"
-        else:
-            label = f"**{item['name']}** *(private)*"
-    else:
-        label = f"[{item['name']}]({item['url']})"
-    return f"- {label} — {lang} · `{date_str}`"
+            return f"[{item['name']}]({hp}) *(private)*"
+        return f"**{item['name']}** *(private)*"
+    return f"[{item['name']}]({item['url']})"
 
 
 def build_activity_markdown(data: dict) -> str:
@@ -210,40 +205,23 @@ def build_activity_markdown(data: dict) -> str:
         key=lambda x: x["pushed_at"],
         reverse=True,
     )
-    recent_lines = "\n".join(format_repo_line(item) for item in recent_items)
-    lang_lines = "\n".join(
-        f"- **{lang['name']}** — `{lang['pct']:.1f}%`"
-        for lang in data["top_languages"]
+    recent_inline = " · ".join(format_recent_inline(item) for item in recent_items)
+    lang_inline = " · ".join(
+        f"`{lang['name']} {lang['pct']:.1f}%`"
+        for lang in data["top_languages"][:6]
     )
 
     summary = (
-        f"Building across **{data['total_repos']} repositories** "
-        f"(**{data['public_repos']} public**, **{data['private_repos']} private**) since {data['created_year']}, "
-        f"with **{data['total_contributions']:,} contributions** "
-        f"(**{data['total_commits']:,} commits**, **{data['total_code_mb']:.1f} MB** indexed across all codebases)."
+        f"Since {data['created_year']}, I've pushed **{data['total_commits']:,} commits** "
+        f"(**{data['total_contributions']:,} all-time contributions**) across "
+        f"**{data['total_repos']} repositories** (**{data['public_repos']} public**, **{data['private_repos']} private**)."
     )
 
     return f"""{START_MARKER}
 {summary}
 
-<table>
-<tr>
-<td valign="top" width="50%">
-
-#### Recently updated
-
-{recent_lines}
-
-</td>
-<td valign="top" width="50%">
-
-#### Languages across all repos
-
-{lang_lines}
-
-</td>
-</tr>
-</table>
+- **Recently active *(public & private)*:** {recent_inline}
+- **Top languages *(all repositories)*:** {lang_inline}
 {END_MARKER}"""
 
 
