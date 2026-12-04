@@ -1,13 +1,22 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "created_year": 2022,
-  "total_repos": 75,
-  "public_repos": 59,
+  "total_repos": 76,
+  "public_repos": 60,
   "private_repos": 16,
-  "total_contributions": 855,
-  "total_commits": 779,
+  "total_contributions": 920,
+  "total_commits": 843,
   "recent_public": [
+    {
+      "name": "linkedin-carousel-engine",
+      "full_name": "Venkatasai6789/linkedin-carousel-engine",
+      "url": "https://github.com/Venkatasai6789/linkedin-carousel-engine",
+      "homepage": "",
+      "private": false,
+      "language": "Python",
+      "pushed_at": "2026-12-04"
+    },
     {
       "name": "Upstride",
       "full_name": "Venkatasai6789/Upstride",
@@ -34,15 +43,6 @@
       "private": false,
       "language": "Python",
       "pushed_at": "2026-11-25"
-    },
-    {
-      "name": "Apraxia",
-      "full_name": "Venkatasai6789/Apraxia",
-      "url": "https://github.com/Venkatasai6789/Apraxia",
-      "homepage": "",
-      "private": false,
-      "language": "Python",
-      "pushed_at": "2026-11-18"
     }
   ],
   "recent_private": [
@@ -78,51 +78,51 @@
     {
       "name": "TypeScript",
       "bytes": 11732605,
-      "pct": 41.8,
+      "pct": 41.0,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 4129567,
-      "pct": 14.7,
+      "bytes": 4675102,
+      "pct": 16.3,
       "color": "#3572A5"
     },
     {
       "name": "Kotlin",
       "bytes": 3153401,
-      "pct": 11.2,
+      "pct": 11.0,
       "color": "#A97BFF"
     },
     {
       "name": "JavaScript",
       "bytes": 3096056,
-      "pct": 11.0,
+      "pct": 10.8,
       "color": "#f1e05a"
     },
     {
       "name": "Dart",
       "bytes": 1808358,
-      "pct": 6.4,
+      "pct": 6.3,
       "color": "#00B4AB"
     },
     {
       "name": "CSS",
-      "bytes": 1166643,
-      "pct": 4.2,
+      "bytes": 1173950,
+      "pct": 4.1,
       "color": "#663399"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 1097221,
-      "pct": 3.9,
+      "pct": 3.8,
       "color": "#DA5B0B"
     },
     {
       "name": "HTML",
       "bytes": 837665,
-      "pct": 3.0,
+      "pct": 2.9,
       "color": "#e34c26"
     }
   ],
-  "total_code_bytes": 28041255
+  "total_code_bytes": 28594097
 }
