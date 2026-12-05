@@ -1,13 +1,22 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "created_year": 2022,
   "total_repos": 76,
   "public_repos": 60,
   "private_repos": 16,
-  "total_contributions": 920,
-  "total_commits": 843,
+  "total_contributions": 925,
+  "total_commits": 848,
   "recent_public": [
+    {
+      "name": "Upstride",
+      "full_name": "Venkatasai6789/Upstride",
+      "url": "https://github.com/Venkatasai6789/Upstride",
+      "homepage": "",
+      "private": false,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-04"
+    },
     {
       "name": "linkedin-carousel-engine",
       "full_name": "Venkatasai6789/linkedin-carousel-engine",
@@ -16,15 +25,6 @@
       "private": false,
       "language": "Python",
       "pushed_at": "2026-12-04"
-    },
-    {
-      "name": "Upstride",
-      "full_name": "Venkatasai6789/Upstride",
-      "url": "https://github.com/Venkatasai6789/Upstride",
-      "homepage": "",
-      "private": false,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-03"
     },
     {
       "name": "Pulse",
@@ -77,8 +77,8 @@
   "top_languages": [
     {
       "name": "TypeScript",
-      "bytes": 11732605,
-      "pct": 41.0,
+      "bytes": 11760491,
+      "pct": 41.1,
       "color": "#3178c6"
     },
     {
@@ -124,5 +124,5 @@
       "color": "#e34c26"
     }
   ],
-  "total_code_bytes": 28594097
+  "total_code_bytes": 28621983
 }

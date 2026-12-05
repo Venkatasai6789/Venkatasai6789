@@ -57,7 +57,7 @@ I'm a Web Developer at the **[KARE ACM Student Chapter](https://kare.acm.org/)**
 ### Languages & activity
 
 <!-- START_SECTION:activity -->
-Since 2022, I've pushed **843 commits** (**920 all-time contributions**) across **76 repositories**.
+Since 2022, I've pushed **848 commits** (**925 all-time contributions**) across **76 repositories**.
 
 <p>
   <picture>
@@ -67,7 +67,7 @@ Since 2022, I've pushed **843 commits** (**920 all-time contributions**) across 
   </picture>
 </p>
 
-- **Recently active:** [linkedin-carousel-engine](https://github.com/Venkatasai6789/linkedin-carousel-engine) · [Upstride](https://github.com/Venkatasai6789/Upstride) · [Pulse](https://github.com/Venkatasai6789/Pulse) · [FlowSense-AI](https://github.com/Venkatasai6789/FlowSense-AI) · **Disfrutar-2K26** · **Portfolio_Website** · **ACM_KARE**
+- **Recently active:** [Upstride](https://github.com/Venkatasai6789/Upstride) · [linkedin-carousel-engine](https://github.com/Venkatasai6789/linkedin-carousel-engine) · [Pulse](https://github.com/Venkatasai6789/Pulse) · [FlowSense-AI](https://github.com/Venkatasai6789/FlowSense-AI) · **Disfrutar-2K26** · **Portfolio_Website** · **ACM_KARE**
 <!-- END_SECTION:activity -->
 
 ---
