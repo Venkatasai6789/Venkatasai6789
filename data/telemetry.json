@@ -1,12 +1,12 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "created_year": 2022,
-  "total_repos": 76,
-  "public_repos": 60,
-  "private_repos": 16,
-  "total_contributions": 925,
-  "total_commits": 848,
+  "total_repos": 77,
+  "public_repos": 59,
+  "private_repos": 18,
+  "total_contributions": 957,
+  "total_commits": 879,
   "recent_public": [
     {
       "name": "Upstride",
@@ -15,15 +15,6 @@
       "homepage": "",
       "private": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-04"
-    },
-    {
-      "name": "linkedin-carousel-engine",
-      "full_name": "Venkatasai6789/linkedin-carousel-engine",
-      "url": "https://github.com/Venkatasai6789/linkedin-carousel-engine",
-      "homepage": "",
-      "private": false,
-      "language": "Python",
       "pushed_at": "2026-12-04"
     },
     {
@@ -43,9 +34,36 @@
       "private": false,
       "language": "Python",
       "pushed_at": "2026-11-25"
+    },
+    {
+      "name": "Apraxia",
+      "full_name": "Venkatasai6789/Apraxia",
+      "url": "https://github.com/Venkatasai6789/Apraxia",
+      "homepage": "",
+      "private": false,
+      "language": "Python",
+      "pushed_at": "2026-11-18"
     }
   ],
   "recent_private": [
+    {
+      "name": "flappy-face",
+      "full_name": "Venkatasai6789/flappy-face",
+      "url": "https://github.com/Venkatasai6789/flappy-face",
+      "homepage": "https://flappy-face-three.vercel.app",
+      "private": true,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-05"
+    },
+    {
+      "name": "linkedin-carousel-engine",
+      "full_name": "Venkatasai6789/linkedin-carousel-engine",
+      "url": "https://github.com/Venkatasai6789/linkedin-carousel-engine",
+      "homepage": "",
+      "private": true,
+      "language": "Python",
+      "pushed_at": "2026-12-05"
+    },
     {
       "name": "Disfrutar-2K26",
       "full_name": "Venkatasai6789/Disfrutar-2K26",
@@ -54,50 +72,32 @@
       "private": true,
       "language": "TypeScript",
       "pushed_at": "2026-08-04"
-    },
-    {
-      "name": "Portfolio_Website",
-      "full_name": "Venkatasai6789/Portfolio_Website",
-      "url": "https://github.com/Venkatasai6789/Portfolio_Website",
-      "homepage": "",
-      "private": true,
-      "language": "TypeScript",
-      "pushed_at": "2026-07-05"
-    },
-    {
-      "name": "ACM_KARE",
-      "full_name": "Venkatasai6789/ACM_KARE",
-      "url": "https://github.com/Venkatasai6789/ACM_KARE",
-      "homepage": "",
-      "private": true,
-      "language": "TypeScript",
-      "pushed_at": "2026-05-16"
     }
   ],
   "top_languages": [
     {
       "name": "TypeScript",
       "bytes": 11760491,
-      "pct": 41.1,
+      "pct": 40.7,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 4675102,
-      "pct": 16.3,
+      "bytes": 4898790,
+      "pct": 16.9,
       "color": "#3572A5"
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 3171609,
+      "pct": 11.0,
+      "color": "#f1e05a"
     },
     {
       "name": "Kotlin",
       "bytes": 3153401,
-      "pct": 11.0,
+      "pct": 10.9,
       "color": "#A97BFF"
-    },
-    {
-      "name": "JavaScript",
-      "bytes": 3096056,
-      "pct": 10.8,
-      "color": "#f1e05a"
     },
     {
       "name": "Dart",
@@ -107,7 +107,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 1173950,
+      "bytes": 1175941,
       "pct": 4.1,
       "color": "#663399"
     },
@@ -119,10 +119,10 @@
     },
     {
       "name": "HTML",
-      "bytes": 837665,
+      "bytes": 839253,
       "pct": 2.9,
       "color": "#e34c26"
     }
   ],
-  "total_code_bytes": 28621983
+  "total_code_bytes": 28924803
 }
