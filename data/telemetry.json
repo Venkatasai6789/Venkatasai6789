@@ -1,6 +1,6 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "created_year": 2022,
   "total_repos": 77,
   "public_repos": 59,
@@ -47,21 +47,21 @@
   ],
   "recent_private": [
     {
-      "name": "flappy-face",
-      "full_name": "Venkatasai6789/flappy-face",
-      "url": "https://github.com/Venkatasai6789/flappy-face",
-      "homepage": "https://flappy-face-three.vercel.app",
-      "private": true,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-05"
-    },
-    {
       "name": "linkedin-carousel-engine",
       "full_name": "Venkatasai6789/linkedin-carousel-engine",
       "url": "https://github.com/Venkatasai6789/linkedin-carousel-engine",
       "homepage": "",
       "private": true,
       "language": "Python",
+      "pushed_at": "2026-12-06"
+    },
+    {
+      "name": "flappy-face",
+      "full_name": "Venkatasai6789/flappy-face",
+      "url": "https://github.com/Venkatasai6789/flappy-face",
+      "homepage": "https://flappy-face-three.vercel.app",
+      "private": true,
+      "language": "JavaScript",
       "pushed_at": "2026-12-05"
     },
     {
