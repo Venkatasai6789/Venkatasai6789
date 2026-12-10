@@ -1,13 +1,22 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "created_year": 2022,
-  "total_repos": 77,
-  "public_repos": 59,
+  "total_repos": 78,
+  "public_repos": 60,
   "private_repos": 18,
-  "total_contributions": 957,
-  "total_commits": 879,
+  "total_contributions": 968,
+  "total_commits": 889,
   "recent_public": [
+    {
+      "name": "Accuknox",
+      "full_name": "Venkatasai6789/Accuknox",
+      "url": "https://github.com/Venkatasai6789/Accuknox",
+      "homepage": "",
+      "private": false,
+      "language": "Python",
+      "pushed_at": "2026-12-09"
+    },
     {
       "name": "Upstride",
       "full_name": "Venkatasai6789/Upstride",
@@ -34,15 +43,6 @@
       "private": false,
       "language": "Python",
       "pushed_at": "2026-11-25"
-    },
-    {
-      "name": "Apraxia",
-      "full_name": "Venkatasai6789/Apraxia",
-      "url": "https://github.com/Venkatasai6789/Apraxia",
-      "homepage": "",
-      "private": false,
-      "language": "Python",
-      "pushed_at": "2026-11-18"
     }
   ],
   "recent_private": [
@@ -53,7 +53,7 @@
       "homepage": "",
       "private": true,
       "language": "Python",
-      "pushed_at": "2026-12-08"
+      "pushed_at": "2026-12-09"
     },
     {
       "name": "flappy-face",
@@ -83,7 +83,7 @@
     },
     {
       "name": "Python",
-      "bytes": 4898790,
+      "bytes": 4900487,
       "pct": 16.9,
       "color": "#3572A5"
     },
@@ -124,5 +124,5 @@
       "color": "#e34c26"
     }
   ],
-  "total_code_bytes": 28924803
+  "total_code_bytes": 28926500
 }
