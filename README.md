@@ -67,7 +67,7 @@ Since 2022, I've pushed **889 commits** (**968 all-time contributions**) across 
   </picture>
 </p>
 
-- **Recently active:** [Accuknox](https://github.com/Venkatasai6789/Accuknox) · **linkedin-carousel-engine** · [flappy-face](https://flappy-face-three.vercel.app) · [Upstride](https://github.com/Venkatasai6789/Upstride) · [Pulse](https://github.com/Venkatasai6789/Pulse) · [FlowSense-AI](https://github.com/Venkatasai6789/FlowSense-AI) · **Disfrutar-2K26**
+- **Recently active:** **linkedin-carousel-engine** · [Accuknox](https://github.com/Venkatasai6789/Accuknox) · [flappy-face](https://flappy-face-three.vercel.app) · [Upstride](https://github.com/Venkatasai6789/Upstride) · [Pulse](https://github.com/Venkatasai6789/Pulse) · [FlowSense-AI](https://github.com/Venkatasai6789/FlowSense-AI) · **Disfrutar-2K26**
 <!-- END_SECTION:activity -->
 
 ---
