@@ -1,13 +1,31 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "created_year": 2022,
   "total_repos": 78,
   "public_repos": 60,
   "private_repos": 18,
-  "total_contributions": 968,
-  "total_commits": 889,
+  "total_contributions": 981,
+  "total_commits": 902,
   "recent_public": [
+    {
+      "name": "Upstride",
+      "full_name": "Venkatasai6789/Upstride",
+      "url": "https://github.com/Venkatasai6789/Upstride",
+      "homepage": "",
+      "private": false,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-12"
+    },
+    {
+      "name": "NetFuse",
+      "full_name": "Venkatasai6789/NetFuse",
+      "url": "https://github.com/Venkatasai6789/NetFuse",
+      "homepage": "",
+      "private": false,
+      "language": "Dart",
+      "pushed_at": "2026-12-12"
+    },
     {
       "name": "Accuknox",
       "full_name": "Venkatasai6789/Accuknox",
@@ -18,15 +36,6 @@
       "pushed_at": "2026-12-09"
     },
     {
-      "name": "Upstride",
-      "full_name": "Venkatasai6789/Upstride",
-      "url": "https://github.com/Venkatasai6789/Upstride",
-      "homepage": "",
-      "private": false,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-04"
-    },
-    {
       "name": "Pulse",
       "full_name": "Venkatasai6789/Pulse",
       "url": "https://github.com/Venkatasai6789/Pulse",
@@ -34,15 +43,6 @@
       "private": false,
       "language": "Dart",
       "pushed_at": "2026-11-26"
-    },
-    {
-      "name": "FlowSense-AI",
-      "full_name": "Venkatasai6789/FlowSense-AI",
-      "url": "https://github.com/Venkatasai6789/FlowSense-AI",
-      "homepage": "",
-      "private": false,
-      "language": "Python",
-      "pushed_at": "2026-11-25"
     }
   ],
   "recent_private": [
@@ -53,7 +53,7 @@
       "homepage": "",
       "private": true,
       "language": "Python",
-      "pushed_at": "2026-12-10"
+      "pushed_at": "2026-12-11"
     },
     {
       "name": "flappy-face",
@@ -77,52 +77,52 @@
   "top_languages": [
     {
       "name": "TypeScript",
-      "bytes": 11760491,
-      "pct": 40.7,
+      "bytes": 11793242,
+      "pct": 38.2,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 4900487,
-      "pct": 16.9,
+      "bytes": 4912133,
+      "pct": 15.9,
       "color": "#3572A5"
     },
     {
-      "name": "JavaScript",
-      "bytes": 3171609,
-      "pct": 11.0,
-      "color": "#f1e05a"
-    },
-    {
       "name": "Kotlin",
-      "bytes": 3153401,
-      "pct": 10.9,
+      "bytes": 3671126,
+      "pct": 11.9,
       "color": "#A97BFF"
     },
     {
+      "name": "JavaScript",
+      "bytes": 3188335,
+      "pct": 10.3,
+      "color": "#f1e05a"
+    },
+    {
       "name": "Dart",
-      "bytes": 1808358,
-      "pct": 6.3,
+      "bytes": 3004785,
+      "pct": 9.7,
       "color": "#00B4AB"
     },
     {
       "name": "CSS",
       "bytes": 1175941,
-      "pct": 4.1,
+      "pct": 3.8,
       "color": "#663399"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 1097221,
-      "pct": 3.8,
+      "pct": 3.6,
       "color": "#DA5B0B"
     },
     {
       "name": "HTML",
       "bytes": 839253,
-      "pct": 2.9,
+      "pct": 2.7,
       "color": "#e34c26"
     }
   ],
-  "total_code_bytes": 28926500
+  "total_code_bytes": 30837091
 }
