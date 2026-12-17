@@ -1,13 +1,31 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "created_year": 2022,
-  "total_repos": 78,
-  "public_repos": 60,
+  "total_repos": 79,
+  "public_repos": 61,
   "private_repos": 18,
-  "total_contributions": 995,
-  "total_commits": 916,
+  "total_contributions": 998,
+  "total_commits": 918,
   "recent_public": [
+    {
+      "name": "smart-water",
+      "full_name": "Venkatasai6789/smart-water",
+      "url": "https://github.com/Venkatasai6789/smart-water",
+      "homepage": "",
+      "private": false,
+      "language": "Dart",
+      "pushed_at": "2026-12-16"
+    },
+    {
+      "name": "Apraxia",
+      "full_name": "Venkatasai6789/Apraxia",
+      "url": "https://github.com/Venkatasai6789/Apraxia",
+      "homepage": "",
+      "private": false,
+      "language": "Jupyter Notebook",
+      "pushed_at": "2026-12-16"
+    },
     {
       "name": "Klyro",
       "full_name": "Venkatasai6789/Klyro",
@@ -25,24 +43,6 @@
       "private": false,
       "language": "TypeScript",
       "pushed_at": "2026-12-13"
-    },
-    {
-      "name": "NetFuse",
-      "full_name": "Venkatasai6789/NetFuse",
-      "url": "https://github.com/Venkatasai6789/NetFuse",
-      "homepage": "",
-      "private": false,
-      "language": "Dart",
-      "pushed_at": "2026-12-12"
-    },
-    {
-      "name": "Accuknox",
-      "full_name": "Venkatasai6789/Accuknox",
-      "url": "https://github.com/Venkatasai6789/Accuknox",
-      "homepage": "",
-      "private": false,
-      "language": "Python",
-      "pushed_at": "2026-12-09"
     }
   ],
   "recent_private": [
@@ -53,7 +53,7 @@
       "homepage": "",
       "private": true,
       "language": "Python",
-      "pushed_at": "2026-12-15"
+      "pushed_at": "2026-12-16"
     },
     {
       "name": "flappy-face",
@@ -77,52 +77,52 @@
   "top_languages": [
     {
       "name": "TypeScript",
-      "bytes": 11833244,
-      "pct": 37.5,
+      "bytes": 12279182,
+      "pct": 30.0,
       "color": "#3178c6"
     },
     {
+      "name": "Jupyter Notebook",
+      "bytes": 8639506,
+      "pct": 21.1,
+      "color": "#DA5B0B"
+    },
+    {
       "name": "Python",
-      "bytes": 4912133,
-      "pct": 15.6,
+      "bytes": 4999298,
+      "pct": 12.2,
       "color": "#3572A5"
     },
     {
+      "name": "Dart",
+      "bytes": 3953724,
+      "pct": 9.7,
+      "color": "#00B4AB"
+    },
+    {
       "name": "Kotlin",
-      "bytes": 3671126,
-      "pct": 11.6,
+      "bytes": 3671254,
+      "pct": 9.0,
       "color": "#A97BFF"
     },
     {
       "name": "JavaScript",
       "bytes": 3209619,
-      "pct": 10.2,
+      "pct": 7.8,
       "color": "#f1e05a"
-    },
-    {
-      "name": "Dart",
-      "bytes": 3004785,
-      "pct": 9.5,
-      "color": "#00B4AB"
     },
     {
       "name": "C#",
       "bytes": 1448097,
-      "pct": 4.6,
+      "pct": 3.5,
       "color": "#7355dd"
     },
     {
       "name": "CSS",
-      "bytes": 1181378,
-      "pct": 3.7,
+      "bytes": 1280978,
+      "pct": 3.1,
       "color": "#663399"
-    },
-    {
-      "name": "Jupyter Notebook",
-      "bytes": 1097221,
-      "pct": 3.5,
-      "color": "#DA5B0B"
     }
   ],
-  "total_code_bytes": 31536404
+  "total_code_bytes": 40921022
 }
