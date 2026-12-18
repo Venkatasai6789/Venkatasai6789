@@ -67,7 +67,7 @@ Since 2022, I've pushed **918 commits** (**998 all-time contributions**) across 
   </picture>
 </p>
 
-- **Recently active:** [smart-water](https://github.com/Venkatasai6789/smart-water) · [Apraxia](https://github.com/Venkatasai6789/Apraxia) · **linkedin-carousel-engine** · [Klyro](https://github.com/Venkatasai6789/Klyro) · [Upstride](https://github.com/Venkatasai6789/Upstride) · [flappy-face](https://flappy-face-three.vercel.app) · **Disfrutar-2K26**
+- **Recently active:** **linkedin-carousel-engine** · [smart-water](https://github.com/Venkatasai6789/smart-water) · [Apraxia](https://github.com/Venkatasai6789/Apraxia) · [Klyro](https://github.com/Venkatasai6789/Klyro) · [Upstride](https://github.com/Venkatasai6789/Upstride) · [flappy-face](https://flappy-face-three.vercel.app) · **Disfrutar-2K26**
 <!-- END_SECTION:activity -->
 
 ---
