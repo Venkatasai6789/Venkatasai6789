@@ -1,12 +1,12 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "created_year": 2022,
-  "total_repos": 79,
+  "total_repos": 80,
   "public_repos": 61,
-  "private_repos": 18,
-  "total_contributions": 998,
-  "total_commits": 918,
+  "private_repos": 19,
+  "total_contributions": 1030,
+  "total_commits": 949,
   "recent_public": [
     {
       "name": "smart-water",
@@ -47,13 +47,22 @@
   ],
   "recent_private": [
     {
+      "name": "Klyro-Mobile",
+      "full_name": "Venkatasai6789/Klyro-Mobile",
+      "url": "https://github.com/Venkatasai6789/Klyro-Mobile",
+      "homepage": "",
+      "private": true,
+      "language": "Kotlin",
+      "pushed_at": "2026-12-19"
+    },
+    {
       "name": "linkedin-carousel-engine",
       "full_name": "Venkatasai6789/linkedin-carousel-engine",
       "url": "https://github.com/Venkatasai6789/linkedin-carousel-engine",
       "homepage": "",
       "private": true,
       "language": "Python",
-      "pushed_at": "2026-12-18"
+      "pushed_at": "2026-12-19"
     },
     {
       "name": "flappy-face",
@@ -63,66 +72,57 @@
       "private": true,
       "language": "JavaScript",
       "pushed_at": "2026-12-05"
-    },
-    {
-      "name": "Disfrutar-2K26",
-      "full_name": "Venkatasai6789/Disfrutar-2K26",
-      "url": "https://github.com/Venkatasai6789/Disfrutar-2K26",
-      "homepage": "",
-      "private": true,
-      "language": "TypeScript",
-      "pushed_at": "2026-08-04"
     }
   ],
   "top_languages": [
     {
       "name": "TypeScript",
       "bytes": 12279182,
-      "pct": 30.0,
+      "pct": 29.2,
       "color": "#3178c6"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 8639506,
-      "pct": 21.1,
+      "pct": 20.5,
       "color": "#DA5B0B"
     },
     {
       "name": "Python",
       "bytes": 4999298,
-      "pct": 12.2,
+      "pct": 11.9,
       "color": "#3572A5"
+    },
+    {
+      "name": "Kotlin",
+      "bytes": 4832257,
+      "pct": 11.5,
+      "color": "#A97BFF"
     },
     {
       "name": "Dart",
       "bytes": 3953724,
-      "pct": 9.7,
+      "pct": 9.4,
       "color": "#00B4AB"
     },
     {
-      "name": "Kotlin",
-      "bytes": 3671254,
-      "pct": 9.0,
-      "color": "#A97BFF"
-    },
-    {
       "name": "JavaScript",
-      "bytes": 3209619,
-      "pct": 7.8,
+      "bytes": 3214245,
+      "pct": 7.6,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
       "bytes": 1448097,
-      "pct": 3.5,
+      "pct": 3.4,
       "color": "#7355dd"
     },
     {
       "name": "CSS",
       "bytes": 1280978,
-      "pct": 3.1,
+      "pct": 3.0,
       "color": "#663399"
     }
   ],
-  "total_code_bytes": 40921022
+  "total_code_bytes": 42086651
 }
