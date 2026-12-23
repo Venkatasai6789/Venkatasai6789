@@ -1,12 +1,12 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "created_year": 2022,
-  "total_repos": 81,
+  "total_repos": 82,
   "public_repos": 61,
-  "private_repos": 20,
-  "total_contributions": 1062,
-  "total_commits": 972,
+  "private_repos": 21,
+  "total_contributions": 1065,
+  "total_commits": 974,
   "recent_public": [
     {
       "name": "smart-water",
@@ -47,13 +47,13 @@
   ],
   "recent_private": [
     {
-      "name": "egg-rush",
-      "full_name": "Venkatasai6789/egg-rush",
-      "url": "https://github.com/Venkatasai6789/egg-rush",
-      "homepage": "https://egg-rush-pi.vercel.app",
+      "name": "kare-tea-portal",
+      "full_name": "Venkatasai6789/kare-tea-portal",
+      "url": "https://github.com/Venkatasai6789/kare-tea-portal",
+      "homepage": "",
       "private": true,
       "language": "TypeScript",
-      "pushed_at": "2026-12-21"
+      "pushed_at": "2026-12-22"
     },
     {
       "name": "linkedin-carousel-engine",
@@ -62,53 +62,53 @@
       "homepage": "",
       "private": true,
       "language": "Python",
-      "pushed_at": "2026-12-21"
+      "pushed_at": "2026-12-22"
     },
     {
-      "name": "Klyro-Mobile",
-      "full_name": "Venkatasai6789/Klyro-Mobile",
-      "url": "https://github.com/Venkatasai6789/Klyro-Mobile",
-      "homepage": "",
+      "name": "egg-rush",
+      "full_name": "Venkatasai6789/egg-rush",
+      "url": "https://github.com/Venkatasai6789/egg-rush",
+      "homepage": "https://egg-rush-pi.vercel.app",
       "private": true,
-      "language": "Kotlin",
-      "pushed_at": "2026-12-19"
+      "language": "TypeScript",
+      "pushed_at": "2026-12-21"
     }
   ],
   "top_languages": [
     {
       "name": "TypeScript",
-      "bytes": 12657234,
-      "pct": 29.7,
+      "bytes": 13180798,
+      "pct": 30.6,
       "color": "#3178c6"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 8639506,
-      "pct": 20.3,
+      "pct": 20.0,
       "color": "#DA5B0B"
     },
     {
       "name": "Python",
       "bytes": 5032780,
-      "pct": 11.8,
+      "pct": 11.7,
       "color": "#3572A5"
     },
     {
       "name": "Kotlin",
       "bytes": 4832257,
-      "pct": 11.3,
+      "pct": 11.2,
       "color": "#A97BFF"
     },
     {
       "name": "Dart",
       "bytes": 3953724,
-      "pct": 9.3,
+      "pct": 9.2,
       "color": "#00B4AB"
     },
     {
       "name": "JavaScript",
       "bytes": 3264283,
-      "pct": 7.7,
+      "pct": 7.6,
       "color": "#f1e05a"
     },
     {
@@ -119,10 +119,10 @@
     },
     {
       "name": "CSS",
-      "bytes": 1323926,
+      "bytes": 1335580,
       "pct": 3.1,
       "color": "#663399"
     }
   ],
-  "total_code_bytes": 42604386
+  "total_code_bytes": 43140310
 }
