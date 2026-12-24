@@ -1,13 +1,22 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "created_year": 2022,
-  "total_repos": 82,
-  "public_repos": 61,
+  "total_repos": 83,
+  "public_repos": 62,
   "private_repos": 21,
-  "total_contributions": 1065,
-  "total_commits": 974,
+  "total_contributions": 1079,
+  "total_commits": 987,
   "recent_public": [
+    {
+      "name": "venkata-sai-portfolio",
+      "full_name": "Venkatasai6789/venkata-sai-portfolio",
+      "url": "https://github.com/Venkatasai6789/venkata-sai-portfolio",
+      "homepage": "https://venkata-sai-portfolio-two.vercel.app",
+      "private": false,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-23"
+    },
     {
       "name": "smart-water",
       "full_name": "Venkatasai6789/smart-water",
@@ -34,27 +43,9 @@
       "private": false,
       "language": "C#",
       "pushed_at": "2026-12-15"
-    },
-    {
-      "name": "Upstride",
-      "full_name": "Venkatasai6789/Upstride",
-      "url": "https://github.com/Venkatasai6789/Upstride",
-      "homepage": "",
-      "private": false,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-13"
     }
   ],
   "recent_private": [
-    {
-      "name": "kare-tea-portal",
-      "full_name": "Venkatasai6789/kare-tea-portal",
-      "url": "https://github.com/Venkatasai6789/kare-tea-portal",
-      "homepage": "",
-      "private": true,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-22"
-    },
     {
       "name": "linkedin-carousel-engine",
       "full_name": "Venkatasai6789/linkedin-carousel-engine",
@@ -62,6 +53,15 @@
       "homepage": "",
       "private": true,
       "language": "Python",
+      "pushed_at": "2026-12-23"
+    },
+    {
+      "name": "kare-tea-portal",
+      "full_name": "Venkatasai6789/kare-tea-portal",
+      "url": "https://github.com/Venkatasai6789/kare-tea-portal",
+      "homepage": "",
+      "private": true,
+      "language": "TypeScript",
       "pushed_at": "2026-12-22"
     },
     {
@@ -77,52 +77,52 @@
   "top_languages": [
     {
       "name": "TypeScript",
-      "bytes": 13180798,
-      "pct": 30.6,
+      "bytes": 13630244,
+      "pct": 31.2,
       "color": "#3178c6"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 8639506,
-      "pct": 20.0,
+      "pct": 19.8,
       "color": "#DA5B0B"
     },
     {
       "name": "Python",
-      "bytes": 5032780,
-      "pct": 11.7,
+      "bytes": 5035882,
+      "pct": 11.5,
       "color": "#3572A5"
     },
     {
       "name": "Kotlin",
       "bytes": 4832257,
-      "pct": 11.2,
+      "pct": 11.0,
       "color": "#A97BFF"
     },
     {
       "name": "Dart",
       "bytes": 3953724,
-      "pct": 9.2,
+      "pct": 9.0,
       "color": "#00B4AB"
     },
     {
       "name": "JavaScript",
-      "bytes": 3264283,
-      "pct": 7.6,
+      "bytes": 3292838,
+      "pct": 7.5,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
       "bytes": 1448097,
-      "pct": 3.4,
+      "pct": 3.3,
       "color": "#7355dd"
     },
     {
       "name": "CSS",
-      "bytes": 1335580,
-      "pct": 3.1,
+      "bytes": 1416930,
+      "pct": 3.2,
       "color": "#663399"
     }
   ],
-  "total_code_bytes": 43140310
+  "total_code_bytes": 43740994
 }
