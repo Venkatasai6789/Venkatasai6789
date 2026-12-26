@@ -1,12 +1,12 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "created_year": 2022,
   "total_repos": 84,
   "public_repos": 62,
   "private_repos": 22,
-  "total_contributions": 1093,
-  "total_commits": 1000,
+  "total_contributions": 1102,
+  "total_commits": 1009,
   "recent_public": [
     {
       "name": "venkata-sai-portfolio",
@@ -15,7 +15,16 @@
       "homepage": "https://venkata-sai-portfolio-two.vercel.app",
       "private": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-24"
+      "pushed_at": "2026-12-25"
+    },
+    {
+      "name": "Prosoda",
+      "full_name": "Venkatasai6789/Prosoda",
+      "url": "https://github.com/Venkatasai6789/Prosoda",
+      "homepage": "",
+      "private": false,
+      "language": "Jupyter Notebook",
+      "pushed_at": "2026-12-25"
     },
     {
       "name": "smart-water",
@@ -24,15 +33,6 @@
       "homepage": "",
       "private": false,
       "language": "Dart",
-      "pushed_at": "2026-12-16"
-    },
-    {
-      "name": "Apraxia",
-      "full_name": "Venkatasai6789/Apraxia",
-      "url": "https://github.com/Venkatasai6789/Apraxia",
-      "homepage": "",
-      "private": false,
-      "language": "Jupyter Notebook",
       "pushed_at": "2026-12-16"
     },
     {
@@ -53,7 +53,7 @@
       "homepage": "",
       "private": true,
       "language": "GDScript",
-      "pushed_at": "2026-12-24"
+      "pushed_at": "2026-12-25"
     },
     {
       "name": "flappy-face",
@@ -77,20 +77,20 @@
   "top_languages": [
     {
       "name": "TypeScript",
-      "bytes": 13643600,
-      "pct": 31.1,
+      "bytes": 13682304,
+      "pct": 31.0,
       "color": "#3178c6"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 8639506,
-      "pct": 19.7,
+      "pct": 19.6,
       "color": "#DA5B0B"
     },
     {
       "name": "Python",
-      "bytes": 5032780,
-      "pct": 11.5,
+      "bytes": 5095465,
+      "pct": 11.6,
       "color": "#3572A5"
     },
     {
@@ -108,7 +108,7 @@
     {
       "name": "JavaScript",
       "bytes": 3281788,
-      "pct": 7.5,
+      "pct": 7.4,
       "color": "#f1e05a"
     },
     {
@@ -119,10 +119,10 @@
     },
     {
       "name": "CSS",
-      "bytes": 1416198,
+      "bytes": 1422079,
       "pct": 3.2,
       "color": "#663399"
     }
   ],
-  "total_code_bytes": 43842846
+  "total_code_bytes": 44075866
 }
