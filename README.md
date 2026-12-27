@@ -57,7 +57,7 @@ I'm a Web Developer at the **[KARE ACM Student Chapter](https://kare.acm.org/)**
 ### Languages & activity
 
 <!-- START_SECTION:activity -->
-Since 2022, I've pushed **1,009 commits** (**1,102 all-time contributions**) across **84 repositories**.
+Since 2022, I've pushed **1,018 commits** (**1,112 all-time contributions**) across **85 repositories**.
 
 <p>
   <picture>
@@ -67,7 +67,7 @@ Since 2022, I've pushed **1,009 commits** (**1,102 all-time contributions**) acr
   </picture>
 </p>
 
-- **Recently active:** [venkata-sai-portfolio](https://github.com/Venkatasai6789/venkata-sai-portfolio) · [Prosoda](https://github.com/Venkatasai6789/Prosoda) · **gas-master** · [flappy-face](https://flappy-face-three.vercel.app) · **linkedin-carousel-engine** · [smart-water](https://github.com/Venkatasai6789/smart-water) · [Klyro](https://github.com/Venkatasai6789/Klyro)
+- **Recently active:** [venkata-sai-portfolio](https://github.com/Venkatasai6789/venkata-sai-portfolio) · [VEYRO](https://github.com/Venkatasai6789/VEYRO) · [ward](https://github.com/Venkatasai6789/ward) · [flappy-face](https://flappy-face-three.vercel.app) · **linkedin-carousel-engine** · [Prosoda](https://github.com/Venkatasai6789/Prosoda) · **gas-master**
 <!-- END_SECTION:activity -->
 
 ---

@@ -1,12 +1,12 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "created_year": 2022,
-  "total_repos": 84,
-  "public_repos": 62,
+  "total_repos": 85,
+  "public_repos": 63,
   "private_repos": 22,
-  "total_contributions": 1102,
-  "total_commits": 1009,
+  "total_contributions": 1112,
+  "total_commits": 1018,
   "recent_public": [
     {
       "name": "venkata-sai-portfolio",
@@ -15,7 +15,25 @@
       "homepage": "https://venkata-sai-portfolio-two.vercel.app",
       "private": false,
       "language": "TypeScript",
-      "pushed_at": "2026-12-25"
+      "pushed_at": "2026-12-26"
+    },
+    {
+      "name": "VEYRO",
+      "full_name": "Venkatasai6789/VEYRO",
+      "url": "https://github.com/Venkatasai6789/VEYRO",
+      "homepage": "",
+      "private": false,
+      "language": "Code",
+      "pushed_at": "2026-12-26"
+    },
+    {
+      "name": "ward",
+      "full_name": "Venkatasai6789/ward",
+      "url": "https://github.com/Venkatasai6789/ward",
+      "homepage": "https://ai-driven-incident-response.vercel.app",
+      "private": false,
+      "language": "Python",
+      "pushed_at": "2026-12-26"
     },
     {
       "name": "Prosoda",
@@ -25,36 +43,9 @@
       "private": false,
       "language": "Jupyter Notebook",
       "pushed_at": "2026-12-25"
-    },
-    {
-      "name": "smart-water",
-      "full_name": "Venkatasai6789/smart-water",
-      "url": "https://github.com/Venkatasai6789/smart-water",
-      "homepage": "",
-      "private": false,
-      "language": "Dart",
-      "pushed_at": "2026-12-16"
-    },
-    {
-      "name": "Klyro",
-      "full_name": "Venkatasai6789/Klyro",
-      "url": "https://github.com/Venkatasai6789/Klyro",
-      "homepage": "",
-      "private": false,
-      "language": "C#",
-      "pushed_at": "2026-12-15"
     }
   ],
   "recent_private": [
-    {
-      "name": "gas-master",
-      "full_name": "Venkatasai6789/gas-master",
-      "url": "https://github.com/Venkatasai6789/gas-master",
-      "homepage": "",
-      "private": true,
-      "language": "GDScript",
-      "pushed_at": "2026-12-25"
-    },
     {
       "name": "flappy-face",
       "full_name": "Venkatasai6789/flappy-face",
@@ -62,7 +53,7 @@
       "homepage": "https://flappy-face-three.vercel.app",
       "private": true,
       "language": "JavaScript",
-      "pushed_at": "2026-12-24"
+      "pushed_at": "2026-12-26"
     },
     {
       "name": "linkedin-carousel-engine",
@@ -71,38 +62,47 @@
       "homepage": "",
       "private": true,
       "language": "Python",
-      "pushed_at": "2026-12-24"
+      "pushed_at": "2026-12-26"
+    },
+    {
+      "name": "gas-master",
+      "full_name": "Venkatasai6789/gas-master",
+      "url": "https://github.com/Venkatasai6789/gas-master",
+      "homepage": "",
+      "private": true,
+      "language": "GDScript",
+      "pushed_at": "2026-12-25"
     }
   ],
   "top_languages": [
     {
       "name": "TypeScript",
-      "bytes": 13682304,
-      "pct": 31.0,
+      "bytes": 13873249,
+      "pct": 31.1,
       "color": "#3178c6"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 8639506,
-      "pct": 19.6,
+      "pct": 19.4,
       "color": "#DA5B0B"
     },
     {
       "name": "Python",
-      "bytes": 5095465,
-      "pct": 11.6,
+      "bytes": 5348764,
+      "pct": 12.0,
       "color": "#3572A5"
     },
     {
       "name": "Kotlin",
       "bytes": 4832257,
-      "pct": 11.0,
+      "pct": 10.8,
       "color": "#A97BFF"
     },
     {
       "name": "Dart",
       "bytes": 3953724,
-      "pct": 9.0,
+      "pct": 8.9,
       "color": "#00B4AB"
     },
     {
@@ -114,15 +114,15 @@
     {
       "name": "C#",
       "bytes": 1448097,
-      "pct": 3.3,
+      "pct": 3.2,
       "color": "#7355dd"
     },
     {
       "name": "CSS",
-      "bytes": 1422079,
+      "bytes": 1431558,
       "pct": 3.2,
       "color": "#663399"
     }
   ],
-  "total_code_bytes": 44075866
+  "total_code_bytes": 44580434
 }
