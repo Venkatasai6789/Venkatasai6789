@@ -1,13 +1,22 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "created_year": 2022,
-  "total_repos": 85,
+  "total_repos": 86,
   "public_repos": 63,
-  "private_repos": 22,
-  "total_contributions": 1112,
+  "private_repos": 23,
+  "total_contributions": 1113,
   "total_commits": 1018,
   "recent_public": [
+    {
+      "name": "-ACM-WEBSITE26",
+      "full_name": "KAREACM/-ACM-WEBSITE26",
+      "url": "https://github.com/KAREACM/-ACM-WEBSITE26",
+      "homepage": "",
+      "private": false,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-27"
+    },
     {
       "name": "venkata-sai-portfolio",
       "full_name": "Venkatasai6789/venkata-sai-portfolio",
@@ -34,26 +43,17 @@
       "private": false,
       "language": "Python",
       "pushed_at": "2026-12-26"
-    },
-    {
-      "name": "Prosoda",
-      "full_name": "Venkatasai6789/Prosoda",
-      "url": "https://github.com/Venkatasai6789/Prosoda",
-      "homepage": "",
-      "private": false,
-      "language": "Jupyter Notebook",
-      "pushed_at": "2026-12-25"
     }
   ],
   "recent_private": [
     {
-      "name": "flappy-face",
-      "full_name": "Venkatasai6789/flappy-face",
-      "url": "https://github.com/Venkatasai6789/flappy-face",
-      "homepage": "https://flappy-face-three.vercel.app",
+      "name": "fartageddon",
+      "full_name": "Venkatasai6789/fartageddon",
+      "url": "https://github.com/Venkatasai6789/fartageddon",
+      "homepage": "https://fartageddon.vercel.app",
       "private": true,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-26"
+      "language": "TypeScript",
+      "pushed_at": "2026-12-27"
     },
     {
       "name": "linkedin-carousel-engine",
@@ -62,35 +62,35 @@
       "homepage": "",
       "private": true,
       "language": "Python",
-      "pushed_at": "2026-12-26"
+      "pushed_at": "2026-12-27"
     },
     {
-      "name": "gas-master",
-      "full_name": "Venkatasai6789/gas-master",
-      "url": "https://github.com/Venkatasai6789/gas-master",
-      "homepage": "",
+      "name": "flappy-face",
+      "full_name": "Venkatasai6789/flappy-face",
+      "url": "https://github.com/Venkatasai6789/flappy-face",
+      "homepage": "https://flappy-face-three.vercel.app",
       "private": true,
-      "language": "GDScript",
-      "pushed_at": "2026-12-25"
+      "language": "JavaScript",
+      "pushed_at": "2026-12-26"
     }
   ],
   "top_languages": [
     {
       "name": "TypeScript",
-      "bytes": 13873249,
-      "pct": 31.1,
+      "bytes": 14073877,
+      "pct": 31.4,
       "color": "#3178c6"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 8639506,
-      "pct": 19.4,
+      "pct": 19.3,
       "color": "#DA5B0B"
     },
     {
       "name": "Python",
-      "bytes": 5348764,
-      "pct": 12.0,
+      "bytes": 5423697,
+      "pct": 12.1,
       "color": "#3572A5"
     },
     {
@@ -102,27 +102,27 @@
     {
       "name": "Dart",
       "bytes": 3953724,
-      "pct": 8.9,
+      "pct": 8.8,
       "color": "#00B4AB"
     },
     {
       "name": "JavaScript",
-      "bytes": 3281788,
-      "pct": 7.4,
+      "bytes": 3285721,
+      "pct": 7.3,
       "color": "#f1e05a"
+    },
+    {
+      "name": "CSS",
+      "bytes": 1450197,
+      "pct": 3.2,
+      "color": "#663399"
     },
     {
       "name": "C#",
       "bytes": 1448097,
       "pct": 3.2,
       "color": "#7355dd"
-    },
-    {
-      "name": "CSS",
-      "bytes": 1431558,
-      "pct": 3.2,
-      "color": "#663399"
     }
   ],
-  "total_code_bytes": 44580434
+  "total_code_bytes": 44879397
 }
