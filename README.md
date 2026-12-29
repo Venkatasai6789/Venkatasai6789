@@ -67,7 +67,7 @@ Since 2022, I've pushed **1,018 commits** (**1,113 all-time contributions**) acr
   </picture>
 </p>
 
-- **Recently active:** [-ACM-WEBSITE26](https://github.com/KAREACM/-ACM-WEBSITE26) · [fartageddon](https://fartageddon.vercel.app) · **linkedin-carousel-engine** · [venkata-sai-portfolio](https://github.com/Venkatasai6789/venkata-sai-portfolio) · [VEYRO](https://github.com/Venkatasai6789/VEYRO) · [ward](https://github.com/Venkatasai6789/ward) · [flappy-face](https://flappy-face-three.vercel.app)
+- **Recently active:** **linkedin-carousel-engine** · [-ACM-WEBSITE26](https://github.com/KAREACM/-ACM-WEBSITE26) · [fartageddon](https://fartageddon.vercel.app) · [venkata-sai-portfolio](https://github.com/Venkatasai6789/venkata-sai-portfolio) · [VEYRO](https://github.com/Venkatasai6789/VEYRO) · [ward](https://github.com/Venkatasai6789/ward) · [flappy-face](https://flappy-face-three.vercel.app)
 <!-- END_SECTION:activity -->
 
 ---

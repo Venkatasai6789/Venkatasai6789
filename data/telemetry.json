@@ -1,6 +1,6 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "created_year": 2022,
   "total_repos": 86,
   "public_repos": 63,
@@ -47,21 +47,21 @@
   ],
   "recent_private": [
     {
-      "name": "fartageddon",
-      "full_name": "Venkatasai6789/fartageddon",
-      "url": "https://github.com/Venkatasai6789/fartageddon",
-      "homepage": "https://fartageddon.vercel.app",
-      "private": true,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-27"
-    },
-    {
       "name": "linkedin-carousel-engine",
       "full_name": "Venkatasai6789/linkedin-carousel-engine",
       "url": "https://github.com/Venkatasai6789/linkedin-carousel-engine",
       "homepage": "",
       "private": true,
       "language": "Python",
+      "pushed_at": "2026-12-28"
+    },
+    {
+      "name": "fartageddon",
+      "full_name": "Venkatasai6789/fartageddon",
+      "url": "https://github.com/Venkatasai6789/fartageddon",
+      "homepage": "https://fartageddon.vercel.app",
+      "private": true,
+      "language": "TypeScript",
       "pushed_at": "2026-12-27"
     },
     {
