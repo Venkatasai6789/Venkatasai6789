@@ -1,12 +1,12 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "created_year": 2022,
-  "total_repos": 86,
+  "total_repos": 87,
   "public_repos": 63,
-  "private_repos": 23,
-  "total_contributions": 1113,
-  "total_commits": 1018,
+  "private_repos": 24,
+  "total_contributions": 1116,
+  "total_commits": 1020,
   "recent_public": [
     {
       "name": "-ACM-WEBSITE26",
@@ -47,44 +47,44 @@
   ],
   "recent_private": [
     {
+      "name": "codechef-course-scraper",
+      "full_name": "Venkatasai6789/codechef-course-scraper",
+      "url": "https://github.com/Venkatasai6789/codechef-course-scraper",
+      "homepage": "",
+      "private": true,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-30"
+    },
+    {
       "name": "linkedin-carousel-engine",
       "full_name": "Venkatasai6789/linkedin-carousel-engine",
       "url": "https://github.com/Venkatasai6789/linkedin-carousel-engine",
       "homepage": "",
       "private": true,
       "language": "Python",
-      "pushed_at": "2026-12-29"
+      "pushed_at": "2026-12-30"
     },
     {
-      "name": "fartageddon",
-      "full_name": "Venkatasai6789/fartageddon",
-      "url": "https://github.com/Venkatasai6789/fartageddon",
-      "homepage": "https://fartageddon.vercel.app",
+      "name": "kare-tea-portal",
+      "full_name": "Venkatasai6789/kare-tea-portal",
+      "url": "https://github.com/Venkatasai6789/kare-tea-portal",
+      "homepage": "https://kare-tea-portal.vercel.app",
       "private": true,
       "language": "TypeScript",
-      "pushed_at": "2026-12-27"
-    },
-    {
-      "name": "flappy-face",
-      "full_name": "Venkatasai6789/flappy-face",
-      "url": "https://github.com/Venkatasai6789/flappy-face",
-      "homepage": "https://flappy-face-three.vercel.app",
-      "private": true,
-      "language": "JavaScript",
-      "pushed_at": "2026-12-26"
+      "pushed_at": "2026-12-30"
     }
   ],
   "top_languages": [
     {
       "name": "TypeScript",
-      "bytes": 14073877,
+      "bytes": 14114190,
       "pct": 31.4,
       "color": "#3178c6"
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 8639506,
-      "pct": 19.3,
+      "pct": 19.2,
       "color": "#DA5B0B"
     },
     {
@@ -96,7 +96,7 @@
     {
       "name": "Kotlin",
       "bytes": 4832257,
-      "pct": 10.8,
+      "pct": 10.7,
       "color": "#A97BFF"
     },
     {
@@ -107,8 +107,8 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 3285721,
-      "pct": 7.3,
+      "bytes": 3373515,
+      "pct": 7.5,
       "color": "#f1e05a"
     },
     {
@@ -124,5 +124,5 @@
       "color": "#7355dd"
     }
   ],
-  "total_code_bytes": 44879397
+  "total_code_bytes": 45007504
 }
