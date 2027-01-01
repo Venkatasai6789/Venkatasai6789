@@ -67,7 +67,7 @@ Since 2022, I've pushed **1,020 commits** (**1,116 all-time contributions**) acr
   </picture>
 </p>
 
-- **Recently active:** **codechef-course-scraper** · **linkedin-carousel-engine** · [kare-tea-portal](https://kare-tea-portal.vercel.app) · [-ACM-WEBSITE26](https://github.com/KAREACM/-ACM-WEBSITE26) · [venkata-sai-portfolio](https://github.com/Venkatasai6789/venkata-sai-portfolio) · [VEYRO](https://github.com/Venkatasai6789/VEYRO) · [ward](https://github.com/Venkatasai6789/ward)
+- **Recently active:** **linkedin-carousel-engine** · **codechef-course-scraper** · [kare-tea-portal](https://kare-tea-portal.vercel.app) · [-ACM-WEBSITE26](https://github.com/KAREACM/-ACM-WEBSITE26) · [venkata-sai-portfolio](https://github.com/Venkatasai6789/venkata-sai-portfolio) · [VEYRO](https://github.com/Venkatasai6789/VEYRO) · [ward](https://github.com/Venkatasai6789/ward)
 <!-- END_SECTION:activity -->
 
 ---
