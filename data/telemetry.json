@@ -1,13 +1,22 @@
 {
   "username": "Venkatasai6789",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "created_year": 2022,
   "total_repos": 87,
   "public_repos": 63,
   "private_repos": 24,
-  "total_contributions": 1116,
-  "total_commits": 1020,
+  "total_contributions": 1118,
+  "total_commits": 1022,
   "recent_public": [
+    {
+      "name": "venkata-sai-portfolio",
+      "full_name": "Venkatasai6789/venkata-sai-portfolio",
+      "url": "https://github.com/Venkatasai6789/venkata-sai-portfolio",
+      "homepage": "https://venkata-sai-portfolio-two.vercel.app",
+      "private": false,
+      "language": "TypeScript",
+      "pushed_at": "2027-01-01"
+    },
     {
       "name": "-ACM-WEBSITE26",
       "full_name": "KAREACM/-ACM-WEBSITE26",
@@ -16,15 +25,6 @@
       "private": false,
       "language": "TypeScript",
       "pushed_at": "2026-12-27"
-    },
-    {
-      "name": "venkata-sai-portfolio",
-      "full_name": "Venkatasai6789/venkata-sai-portfolio",
-      "url": "https://github.com/Venkatasai6789/venkata-sai-portfolio",
-      "homepage": "https://venkata-sai-portfolio-two.vercel.app",
-      "private": false,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-26"
     },
     {
       "name": "VEYRO",
@@ -53,7 +53,7 @@
       "homepage": "",
       "private": true,
       "language": "Python",
-      "pushed_at": "2026-12-31"
+      "pushed_at": "2027-01-01"
     },
     {
       "name": "codechef-course-scraper",

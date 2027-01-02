@@ -57,7 +57,7 @@ I'm a Web Developer at the **[KARE ACM Student Chapter](https://kare.acm.org/)**
 ### Languages & activity
 
 <!-- START_SECTION:activity -->
-Since 2022, I've pushed **1,020 commits** (**1,116 all-time contributions**) across **87 repositories**.
+Since 2022, I've pushed **1,022 commits** (**1,118 all-time contributions**) across **87 repositories**.
 
 <p>
   <picture>
@@ -67,7 +67,7 @@ Since 2022, I've pushed **1,020 commits** (**1,116 all-time contributions**) acr
   </picture>
 </p>
 
-- **Recently active:** **linkedin-carousel-engine** · **codechef-course-scraper** · [kare-tea-portal](https://kare-tea-portal.vercel.app) · [-ACM-WEBSITE26](https://github.com/KAREACM/-ACM-WEBSITE26) · [venkata-sai-portfolio](https://github.com/Venkatasai6789/venkata-sai-portfolio) · [VEYRO](https://github.com/Venkatasai6789/VEYRO) · [ward](https://github.com/Venkatasai6789/ward)
+- **Recently active:** [venkata-sai-portfolio](https://github.com/Venkatasai6789/venkata-sai-portfolio) · **linkedin-carousel-engine** · **codechef-course-scraper** · [kare-tea-portal](https://kare-tea-portal.vercel.app) · [-ACM-WEBSITE26](https://github.com/KAREACM/-ACM-WEBSITE26) · [VEYRO](https://github.com/Venkatasai6789/VEYRO) · [ward](https://github.com/Venkatasai6789/ward)
 <!-- END_SECTION:activity -->
 
 ---
